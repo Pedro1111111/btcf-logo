@@ -1,10 +1,9 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Bitcoin Future Token (BTCF), a fixed-supply digital token on Polygon.">
+  <meta name="description" content="Bitcoin Future Token (BTCF), a fixed-supply digital token on Polygon. Check its contract and market information.">
   <title>Bitcoin Future Token | BTCF</title>
   <style>
     * { box-sizing: border-box; }
@@ -16,8 +15,9 @@
       text-align: center;
     }
     header { padding: 55px 20px 25px; }
-    .logo { width: 120px; height: 120px; }
+    .logo { width: 120px; height: 120px; object-fit: contain; }
     h1 { color: #e6b638; font-size: 34px; }
+    h2 { color: #e6b638; }
     .ticker { color: #e6b638; font-size: 22px; }
     main {
       max-width: 720px;
@@ -34,6 +34,7 @@
     }
     a { color: #f0c65a; }
     footer { padding: 30px; color: #aaa; font-size: 13px; }
+    .notice { color: #d0d0d0; font-size: 14px; }
   </style>
 </head>
 <body>
@@ -44,35 +45,49 @@
   </header>
 
   <main>
-    <div class="panel">
+    <section class="panel">
       <h2>About BTCF</h2>
-      <p>Bitcoin Future Token (BTCF) is a fixed-supply digital token deployed on the Polygon network. Its total supply is 21 million tokens, designed around a Bitcoin-inspired supply model.</p>
-    </div>
+      <p>Bitcoin Future Token (BTCF) is a digital token deployed on the Polygon PoS network. It has a fixed maximum supply of 21,000,000 BTCF. Its supply model is inspired by Bitcoin's scarcity model; this does not mean BTCF is Bitcoin or is affiliated with Bitcoin.</p>
+    </section>
 
-    <div class="panel">
+    <section class="panel">
       <h2>Token Information</h2>
       <p><strong>Token:</strong> Bitcoin Future Token</p>
       <p><strong>Symbol:</strong> BTCF</p>
       <p><strong>Network:</strong> Polygon PoS</p>
-      <p><strong>Total supply:</strong> 21,000,000 BTCF</p>
+      <p><strong>Maximum supply:</strong> 21,000,000 BTCF</p>
       <p><strong>Decimals:</strong> 18</p>
       <p><strong>Contract:</strong><br>
-        <a href="https://polygonscan.com/token/0x565051B72e693f1983a6DB094e8da86dcf62D84b">
-          0x565051B72e693f1983a6DB094e8da86dcf62D84b
-        </a>
+        <a href="https://polygonscan.com/token/0x565051B72e693f1983a6DB094e8da86dcf62D84b">0x565051B72e693f1983a6DB094e8da86dcf62D84b</a>
       </p>
-    </div>
+      <p><a href="https://polygonscan.com/token/0x565051B72e693f1983a6DB094e8da86dcf62D84b">View the BTCF contract on PolygonScan</a></p>
+    </section>
 
-    <div class="panel">
-      <h2>Official Explorer</h2>
-      <p><a href="https://polygonscan.com/token/0x565051B72e693f1983a6DB094e8da86dcf62D84b">View BTCF on PolygonScan</a></p>
-    </div>
+    <section class="panel">
+      <h2>Market and Liquidity</h2>
+      <p>A BTCF/USDC market is available through a Uniswap V3 pool on Polygon PoS. Market price, liquidity and trading activity can change over time and can be checked on the independent market-tracking page below.</p>
+      <p><a href="https://www.geckoterminal.com/polygon_pos/pools/0x8f2817ccb715bb6a51be467a3e41e24607efcbc1">View the BTCF/USDC pool on GeckoTerminal</a></p>
+      <p class="notice">Pool liquidity is variable and is not guaranteed. A displayed market price or estimated valuation does not mean that the same value can be realised by selling tokens.</p>
+    </section>
+
+    <section class="panel">
+      <h2>Transparency</h2>
+      <p>Visitors are encouraged to verify the token contract, network and on-chain information using PolygonScan, and to review the market information independently before interacting with BTCF.</p>
+      <p>This website provides project information and is not an offer, recommendation or promise of returns.</p>
+    </section>
+
+    <section class="panel">
+      <h2>Risk Notice</h2>
+      <p>Digital assets are volatile and may lose some or all of their value. Trading may be limited by low liquidity, price impact, network fees or lack of buyers. There is no guarantee of profit, market demand or the ability to sell at a particular price. Please do your own research and only take risks you can afford.</p>
+    </section>
+
+    <section class="panel">
+      <h2>Official Contact</h2>
+      <p>Bitcoin Future Token (BTCF)</p>
+      <p>Email: <a href="mailto:pedrogines.lopez@murciaeduca.es">pedrogines.lopez@murciaeduca.es</a></p>
+    </section>
   </main>
-<footer>Bitcoin Future Token (BTCF) · Polygon Network</footer>
-<section>
-  <h2>Official Contact</h2>
-  <p>Bitcoin Future Token (BTCF)</p>
-  <p>Email: <a href="mailto:pedrogines.lopez@murciaeduca.es">pedrogines.lopez@murciaeduca.es</a></p>
-</section>
+
+  <footer>Bitcoin Future Token (BTCF) · Polygon PoS Network</footer>
 </body>
 </html>
